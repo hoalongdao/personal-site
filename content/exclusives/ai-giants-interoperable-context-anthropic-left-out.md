@@ -30,7 +30,7 @@ There is a limit built in. According to Reuters, the letter says users and platf
 
 So your agent's skills and instructions could travel. What it remembers about you might not.
 
-Bloomberg also reported that software makers don't have to join to benefit. They can improve compatibility through an application programming interface.
+According to Bloomberg, software makers don't have to join to benefit. They can improve compatibility through an application programming interface.
 
 ## The empty chair
 
