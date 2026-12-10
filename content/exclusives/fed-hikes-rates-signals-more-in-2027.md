@@ -2,7 +2,7 @@
 title: 'The Fed hikes again and signals two more in 2027. Today, inflation gets its report card'
 date: '2026-12-10'
 slug: 'fed-hikes-rates-signals-more-in-2027'
-excerpt: 'The Federal Reserve raised its key rate a quarter point to 4% to 4.25% and penciled in at least two more hikes next year, brushing off Trump. Stocks shrugged, yields fell, and this morning the November CPI decides who was right.'
+excerpt: "The Federal Reserve raised its key rate a quarter point to 4% to 4.25% and penciled in at least two more hikes next year, brushing off Trump. Stocks shrugged and yields fell. This morning's November CPI matched forecasts, with prices up 3.7% from a year earlier."
 tags: ['federal-reserve', 'interest-rates', 'inflation', 'cpi', 'stocks', 'bonds']
 ---
 
@@ -40,15 +40,17 @@ The Dow ended down 3.63 points at 50,735.17. The S&P 500 rose 0.99 points to 7,2
 
 Bonds did something odd. The 10-year Treasury yield fell 7.7 basis points to about 4.93%, Reuters reported. Yields usually rise after a hike. Traders read Warsh as a Fed that can get inflation under control. "Contrary to the hawkish dot-plot surprise, Chair Warsh explicitly referenced that financial conditions are tighter now than at previous meetings," Neil Sun of BlueBay Fixed Income told CNBC.
 
-Traders are not waiting until spring. CME futures showed about a 70% chance of another quarter-point hike in January, Reuters said.
+Traders are not waiting until spring. After Wednesday's decision, CME futures showed about a 70% chance of another quarter-point hike in January, Reuters said.
 
-## Why today matters
+## November CPI matches forecasts
 
-The calm did not last overnight. Early Thursday, as of about 7:45 a.m. ET, S&P 500 futures were down 0.6% and Nasdaq-100 futures down 0.9%, CNBC reported. Tech led the drop after Nvidia-backed Nscale delayed construction on a West Virginia data center.
+The calm did not last overnight. Early Thursday, as of about 7:45 a.m. ET, before the CPI release, S&P 500 futures were down 0.6% and Nasdaq-100 futures down 0.9%, CNBC reported. Tech led the drop after Nvidia-backed Nscale delayed construction on a West Virginia data center.
 
-The big test lands at 8:30 a.m. ET. That is the November consumer price index. Economists expect a 3.7% annual rise, the same pace as September's CPI. (BLS published no October year-over-year CPI rate because of last year's shutdown.) The Fed's preferred gauge, the PCE price index, rose 3.8% in the year to October, nearly double the 2% target. Rising oil prices tied to renewed Middle East tension could complicate the picture, Ed Yardeni told CNBC.
+The November consumer price index, out at 8:30 a.m. ET, came in exactly as expected. Prices slipped 0.1% on the month as gasoline fell 8.6%, leaving the annual rate at 3.7%, the same pace as September. (BLS published no October year-over-year CPI rate because of last year's shutdown.) Core prices, which strip out food and energy, rose 0.2% and are up 2.9% over the year, cooling from three straight 0.3% gains. The Fed's preferred PCE gauge rose 3.8% in the year to October, nearly double the 2% target.
 
-A hot number makes that January hike look likely. A cool one gives the bond rally some cover.
+Before the release, Ed Yardeni told CNBC that rising oil prices tied to renewed Middle East tension could complicate the picture.
+
+With no surprise in the CPI, the odds of a January hike hinge on December's data.
 
 ## What it means for your wallet
 
@@ -58,7 +60,7 @@ Warsh admitted housing is hurting. "The housing markets have been going in the w
 
 The Fed is not alone. Canada's central bank also hiked on Wednesday, to 2.75%.
 
-For investors, the lesson from Wednesday is simple. The Fed plans to keep pushing. The market will swing on every inflation print. Today's is the first one.
+For investors, the lesson from Wednesday is simple. The Fed plans to keep pushing. The market will swing on every inflation print, and today's matched forecasts.
 
 ## Sources
 
@@ -70,3 +72,4 @@ For investors, the lesson from Wednesday is simple. The Fed plans to keep pushin
 - [CNBC: Stock futures slide as traders await new U.S. inflation data](https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html)
 - [AP via The Philadelphia Inquirer: Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump's pressure](https://www.inquirer.com/wires/ap/federal-reserve-lifts-key-interest-rate-signals-more-hikes-come-despite-trumps-pressure-20261209.html)
 - [BEA: Personal Income and Outlays, October 2026](https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026)
+- [BLS: Consumer Price Index news release, November 2026](https://www.bls.gov/news.release/cpi.nr0.htm)
